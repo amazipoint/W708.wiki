@@ -4,5 +4,7 @@ For the firmware development of W702, there are two different SDKs
 
 (B) OpenWrt based : 
 
-    OpenWrt https://github.com/openwrt/openwrt
-    OpenWrt Wifi driver https://github.com/openwrt/mt76
+    OpenWrt 
+        https://github.com/openwrt/openwrt
+    OpenWrt Wifi driver 
+        https://github.com/openwrt/mt76
